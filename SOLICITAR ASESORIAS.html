@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solicitar Asesoría o Curso</title>
+
+<style>
+body{
+  font-family: Arial;
+  margin:0;
+  background:#f4f4f4;
+}
+
+header{
+  background:#007bff;
+  color:white;
+  text-align:center;
+  padding:20px;
+}
+
+.contenedor{
+  max-width:700px;
+  margin:20px auto;
+  background:white;
+  padding:25px;
+  border-radius:10px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+label{
+  font-weight:bold;
+}
+
+select, input, textarea{
+  width:100%;
+  padding:10px;
+  margin-top:8px;
+  margin-bottom:15px;
+  border-radius:6px;
+  border:1px solid #ccc;
+}
+
+button{
+  width:100%;
+  padding:12px;
+  background:#28a745;
+  color:white;
+  border:none;
+  border-radius:8px;
+  font-weight:bold;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#218838;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+  <h1>Solicitar Asesoría o Curso</h1>
+</header>
+
+<div class="contenedor">
+
+  <label>Tipo de servicio:</label>
+  <select>
+    <option value="">-- Selecciona una opción --</option>
+    <option>Asesoría básica</option>
+    <option>Asesoría avanzada</option>
+    <option>Curso de computación</option>
+    <option>Curso de software</option>
+  </select>
+
+  <label>Especifica lo que necesitas:</label>
+  <textarea rows="4" placeholder="Describe tu necesidad o tema a aprender..."></textarea>
+
+  <label>Nombre:</label>
+  <input type="text" placeholder="Tu nombre">
+
+  <label>Correo:</label>
+  <input type="email" placeholder="Tu correo">
+
+  <button>Enviar solicitud</button>
+
+</div>
+
+</body>
+</html>
